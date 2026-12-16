@@ -14,6 +14,16 @@ Podcast educativo em português brasileiro, produzido como projeto de curso da D
 
 Narração produzida no ElevenLabs com a voz Inácio Cornelius – Brazilian.
 
+## IAs utilizadas
+
+| Ferramenta | Como foi usada |
+| --- | --- |
+| ChatGPT (Codex) | Apoio na documentação, na finalização do episódio e na organização do repositório para a DIO |
+| Higgsfield (GPT Image 2.6) | Geração das imagens-base da capa e do banner |
+| ElevenLabs | Geração da narração com a voz Inácio Cornelius – Brazilian |
+
+Os prompts usados para o nome, o roteiro e os materiais do episódio estão no [registro de prompts](docs/prompts.md).
+
 ## Materiais do projeto
 
 | Material | Descrição |
