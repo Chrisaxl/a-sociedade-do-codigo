@@ -8,6 +8,12 @@
 
 Podcast educativo em português brasileiro, produzido como projeto de curso da DIO. O episódio acompanha uma compra em um aplicativo para explicar o que acontece entre o clique e a resposta na tela. A história passa pelo back-end, pelas APIs, pelos bancos de dados e pela computação em nuvem.
 
+## Neste episódio
+
+- O que acontece depois que você clica em um aplicativo
+- Como as APIs fazem sistemas conversarem
+- Onde os bancos de dados e a nuvem entram nessa história
+
 ## Ouça o episódio
 
 [Ouvir ou baixar o episódio em MP3](audio/episodio-01.mp3)
